@@ -39,6 +39,13 @@
                 </div>
                 @endif
 
+                @if(session('message'))
+                <div class="alert alert-{{ session('type', 'success') }} mb-4 rounded-xl shadow-sm">
+                    <i class="fas fa-check-circle"></i>
+                    <span>{{ session('message') }}</span>
+                </div>
+                @endif
+
                 @if(session('error'))
                 <div class="alert alert-error mb-4 rounded-xl shadow-sm">
                     <i class="fas fa-circle-xmark"></i>

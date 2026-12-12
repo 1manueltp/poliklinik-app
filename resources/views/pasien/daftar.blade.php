@@ -2,14 +2,6 @@
 
     <div class="max-w-2xl mx-auto py-4">
 
-        {{-- Alert Flash Message --}}
-        @if (session('message'))
-        <div class="alert alert-{{ session('type', 'success') }} mb-4 rounded-xl shadow-sm">
-            <i class="fas fa-check-circle"></i>
-            <span>{{ session('message') }}</span>
-        </div>
-        @endif
-
         {{-- Card Pendaftaran Poli --}}
         <div class="card bg-base-100 shadow-md rounded-2xl border border-slate-200">
             <div class="card-body p-8 sm:p-10">
